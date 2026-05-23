@@ -1,0 +1,5 @@
+### HOME GET https://cse341-project1-1-mrql.onrender.com
+
+### GET ALL CONTACTS GET https://cse341-project1-1-mrql.onrender.com/contacts
+
+### GET CONTACT BY ID GET https://cse341-project1-1-mrql.onrender.com/6a00b71970635ce69da8d885
